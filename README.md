@@ -1,16 +1,68 @@
-# React + Vite
+# EventSphere 🌐
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**EventSphere** is a full-stack event platform where users can discover and explore events, host their own events, register for events, and manage their bookings.
 
-Currently, two official plugins are available:
+## 🚧 Project Status
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Currently under development.
 
-## React Compiler
+The frontend is being built first, followed by the backend implementation.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+### Frontend
+- React
+- Vite
+- Tailwind CSS
+- shadcn/ui
+- Lucide React
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Backend (Planned)
+- Node.js
+- Express.js
+- MongoDB
+
+## ✨ Planned Features
+
+- Explore and discover events
+- Host and publish events
+- Event registration and booking management
+- User authentication
+- Payment gateway integration
+
+## 📁 Project Structure
+
+The project will be maintained in two separate repositories:
+
+- **Frontend:** EventSphere-Frontend
+- **Backend:** EventSphere-Backend (Coming Soon)
+
+## ⚙️ Getting Started
+
+Clone the repository:
+
+```bash
+git clone <your-frontend-repository-url>
+```
+
+Navigate to the project directory:
+
+```bash
+cd EventSphere-Frontend
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## 📌 Note
+
+This project is actively under development. More features and documentation will be added as development progresses.

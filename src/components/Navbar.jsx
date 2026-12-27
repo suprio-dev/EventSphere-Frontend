@@ -47,11 +47,7 @@ const [isMobileMenuOpen,setIsMobileMenuOpen]=useState(false);
             >
               <Bookmark className="w-4 h-4" />
               <span>Saved</span>
-              {/* {favorites.length > 0 && (
-                <span className="w-5 h-5 rounded-full bg-orange-100 text-[#E65100] text-[11px] font-bold flex items-center justify-center">
-                  {favorites.length}
-                </span>
-              )} */}
+
             </Link>
 
             <Link

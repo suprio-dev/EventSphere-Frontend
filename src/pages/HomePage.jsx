@@ -6,12 +6,12 @@ import React, { useEffect, useState } from "react";
 import { Link } from "react-router";
 
 export default function Home() {
-  const [isLoading, setIsLoading] = useState(false);
+  const [isLoading, setIsLoading] = useState(true);
   const [featuredEvents, setFeaturedEvents] = useState([]);
 
   useEffect(() => {
     async function getFeaturedEvents() {
-      setIsLoading(true);
+      
       try {
         let {
           data: { data },

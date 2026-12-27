@@ -14,7 +14,7 @@ import { Link } from "react-router";
 import { Badge } from "./ui/badge";
 
 function FeaturedCarousel({ events }) {
-  console.log(events);
+
   const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true }, [
     Autoplay({
       delay: 4000,

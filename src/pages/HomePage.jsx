@@ -11,7 +11,6 @@ export default function Home() {
 
   useEffect(() => {
     async function getFeaturedEvents() {
-      
       try {
         let {
           data: { data },
@@ -19,9 +18,10 @@ export default function Home() {
           "https://eventsphere-server-mfdb.onrender.com/api/events/featured ",
         );
         setFeaturedEvents(data);
-   setIsLoading(false);
-        
-      } catch (error) {}
+      } catch (error) {
+      } finally {
+        setIsLoading(false);
+      }
     }
     getFeaturedEvents();
   }, []);
@@ -88,7 +88,7 @@ export default function Home() {
         {isLoading ? (
           <div className="aspect-21/9 rounded-3xl bg-[#EBE8DF]/50 animate-pulse"></div>
         ) : (
-          <FeaturedCarousel events={featuredEvents}/>
+          <FeaturedCarousel events={featuredEvents} />
         )}
       </section>
     </div>

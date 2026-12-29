@@ -322,24 +322,24 @@ export default function Home() {
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-          {HUB_CITIES.map((c,i) => (
+          {HUB_CITIES.map(({img,name,label},i) => (
             <Link
              key={i} to="/explore"
               className="group relative rounded-2xl overflow-hidden aspect-4/3 bg-stone-900 shadow-subtle border border-[#EBE8DF]"
             >
               <img
-                src={c.img}
-                alt={c.name}
+                src={img}
+                alt={name}
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-75"
               />
               <div className="absolute inset-0 bg-linear-to-t from-black/80 via-black/20 to-transparent" />
               <div className="absolute bottom-4 left-4 right-4 text-white">
                 <div className="flex items-center gap-1.5 text-orange-400 text-xs font-semibold">
                   <MapPin />
-                  <span>{c.name}</span>
+                  <span>{name}</span>
                 </div>
                 <p className="text-xs text-stone-300 font-medium mt-0.5">
-                  {c.label}
+                  {label}
                 </p>
               </div>
             </Link>

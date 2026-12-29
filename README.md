@@ -1,68 +1,165 @@
 # EventSphere 🌐
 
-**EventSphere** is a full-stack event platform where users can discover and explore events, host their own events, register for events, and manage their bookings.
+**EventSphere** is a full-stack event management platform designed to make discovering, hosting, and managing events seamless. Users can explore upcoming events, register for their favourite events, manage bookings, and host their own events.
 
 ## 🚧 Project Status
 
-Currently under development.
+**Currently under active development.**
 
-The frontend is being built first, followed by the backend implementation.
+The frontend is being developed first, followed by backend implementation and integration.
 
 ## 🛠️ Tech Stack
 
 ### Frontend
-- React
-- Vite
-- Tailwind CSS
-- shadcn/ui
-- Lucide React
+
+| Technology | Purpose |
+|---|---|
+| React | Component-based UI development |
+| Vite | Development environment and build tool |
+| Tailwind CSS | Utility-first styling |
+| shadcn/ui | Reusable UI components |
+| Lucide React | Icon library |
+| Redux Toolkit | Global state management |
+| Embla Carousel | Interactive event carousels |
+| date-fns | Date formatting and manipulation |
+| Axios | HTTP requests and API integration |
+| React Router | Client-side routing |
 
 ### Backend (Planned)
-- Node.js
-- Express.js
-- MongoDB
 
-## ✨ Planned Features
+| Technology | Purpose |
+|---|---|
+| Node.js | JavaScript runtime |
+| Express.js | Backend framework |
+| MongoDB | NoSQL database |
+| JWT | Authentication and authorization |
+| REST API | Client-server communication |
 
-- Explore and discover events
-- Host and publish events
-- Event registration and booking management
-- User authentication
-- Payment gateway integration
+## ✨ Features & Roadmap
+
+- [x] Responsive frontend interface
+- [x] Event discovery and exploration UI
+- [x] Featured events carousel
+- [x] Reusable UI components
+- [x] Client-side routing
+- [ ] User authentication and authorization
+- [ ] Create, host, and publish events
+- [ ] Event registration and booking management
+- [ ] User dashboard and booking history
+- [ ] Backend API integration
+- [ ] Payment gateway integration
 
 ## 📁 Project Structure
 
-The project will be maintained in two separate repositories:
+```bash
+EventSphere-Project/
+│
+├── public/
+│
+├── src/
+│   ├── assets/
+│   │
+│   ├── components/
+│   │   ├── common/
+│   │   │   ├── Footer.jsx
+│   │   │   ├── Navbar.jsx
+│   │   │   └── Skeleton.jsx
+│   │   │
+│   │   ├── events/
+│   │   │   ├── EventCard.jsx
+│   │   │   └── FeaturedCarousel.jsx
+│   │   │
+│   │   └── ui/
+│   │       ├── badge.jsx
+│   │       └── button.jsx
+│   │
+│   ├── lib/
+│   │   └── utils.js
+│   │
+│   ├── pages/
+│   │   ├── HomePage.jsx
+│   │   └── NotFoundPage.jsx
+│   │
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+│
+├── .gitignore
+├── components.json
+├── eslint.config.js
+├── index.html
+├── jsconfig.json
+├── LICENSE
+├── package-lock.json
+├── package.json
+├── README.md
+├── tailwind.config.js
+├── vercel.json
+└── vite.config.js
+```
 
-- **Frontend:** EventSphere-Frontend
-- **Backend:** EventSphere-Backend (Coming Soon)
+## 📦 Repository Architecture
+
+EventSphere follows a separate repository architecture to maintain modularity and simplify frontend and backend development.
+
+| Repository | Technology | Responsibility |
+|---|---|---|
+| **EventSphere-Frontend** | React, Vite, Tailwind CSS | User interface, event discovery and client-side functionality |
+| **EventSphere-Backend** | Node.js, Express.js, MongoDB | REST APIs, authentication, event management and booking operations |
+
+- Frontend Repository: [EventSphere-Frontend](<your-frontend-repository-url>)
+- Backend Repository: Coming Soon
 
 ## ⚙️ Getting Started
 
-Clone the repository:
+Follow these steps to run the frontend application locally.
+
+### Prerequisites
+
+- Node.js
+- npm
+- Git
+
+### 1. Clone the repository
 
 ```bash
 git clone <your-frontend-repository-url>
 ```
 
-Navigate to the project directory:
+### 2. Navigate to the project directory
 
 ```bash
-cd EventSphere-Frontend
+cd EventSphere-Project
 ```
 
-Install dependencies:
+### 3. Install dependencies
 
 ```bash
 npm install
 ```
 
-Start the development server:
+### 4. Start the development server
 
 ```bash
 npm run dev
 ```
 
-## 📌 Note
+The application will be available at the local development URL provided by Vite.
 
-This project is actively under development. More features and documentation will be added as development progresses.
+### 5. Build for production
+
+```bash
+npm run build
+```
+
+## 🔮 Future Development
+
+The upcoming development phases will focus on:
+
+- Building a scalable backend architecture.
+- Implementing secure user authentication.
+- Developing event creation and management APIs.
+- Integrating booking and registration functionality.
+- Implementing payment gateway integration.
+- Connecting the frontend with backend services.
+

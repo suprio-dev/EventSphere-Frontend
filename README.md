@@ -2,6 +2,10 @@
 
 **EventSphere** is a full-stack event management platform designed to make discovering, hosting, and managing events seamless. Users can explore upcoming events, register for their favourite events, manage bookings, and host their own events.
 
+## 🚀 Live Demo
+
+**Explore EventSphere:** [https://event-sphere-frontend-gamma.vercel.app/](https://event-sphere-frontend-gamma.vercel.app/)
+
 ## 🚧 Project Status
 
 **Currently under active development.**
@@ -102,17 +106,12 @@ EventSphere-Project/
 
 EventSphere follows a separate repository architecture to maintain modularity and simplify frontend and backend development.
 
-| Repository | Technology | Responsibility |
-|---|---|---|
-| **EventSphere-Frontend** | React, Vite, Tailwind CSS | User interface, event discovery and client-side functionality |
-| **EventSphere-Backend** | Node.js, Express.js, MongoDB | REST APIs, authentication, event management and booking operations |
-
-- Frontend Repository: [EventSphere-Frontend](<your-frontend-repository-url>)
-- Backend Repository: Coming Soon
+| Repository | Technologies | Responsibility | Status |
+|---|---|---|---|
+| **EventSphere-Frontend** | React, Vite, Tailwind CSS | User interface, event discovery and client-side functionality | Under Development |
+| **EventSphere-Backend** | Node.js, Express.js, MongoDB | REST APIs, authentication, event management and booking operations | Coming Soon |
 
 ## ⚙️ Getting Started
-
-Follow these steps to run the frontend application locally.
 
 ### Prerequisites
 
@@ -159,7 +158,6 @@ The upcoming development phases will focus on:
 - Building a scalable backend architecture.
 - Implementing secure user authentication.
 - Developing event creation and management APIs.
-- Integrating booking and registration functionality.
+- Integrating event registration and booking functionality.
 - Implementing payment gateway integration.
 - Connecting the frontend with backend services.
-

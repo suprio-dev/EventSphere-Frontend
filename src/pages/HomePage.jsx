@@ -225,7 +225,7 @@ export default function Home() {
 
         {isLoading ? (
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3.5">
-            {[...Array(6)].map((_, i) => (
+            {[...Array(categories.length)].map((_, i) => (
               <div
                 key={i}
                 className="p-4 rounded-2xl bg-white border border-[#EBE8DF] animate-pulse space-y-3"
@@ -296,7 +296,7 @@ export default function Home() {
 
         {isLoading ? (
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {[...Array(8)].map((_, i) => (
+            {[...Array(trendingEvents.length)].map((_, i) => (
               < Skeleton />
             ))}
           </div>

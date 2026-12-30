@@ -21,9 +21,9 @@ import { useEffect, useState } from "react";
 import { toast } from "sonner";
 
 const Modes = {
-  "in-person": "In-Person Gathering",
-  online: "Online Conclave",
-  hybrid: "Hybrid Format",
+  "in-person": "In Person",
+  online: "Online",
+  hybrid: "Hybrid",
 };
 
 export default function EventDetailsPage() {

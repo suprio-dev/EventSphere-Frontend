@@ -391,10 +391,10 @@ export default function EventDetailsPage() {
               </div>
 
               <div className="text-right">
-                <span className="text-xs font-semibold px-2.5 py-1 bg-stone-100 text-stone-700 rounded-lg">
-                  {getDaysRemaining(event.startDate)}
-                </span>
-              </div>
+  <span className="text-xs font-semibold px-3 py-1.5 bg-orange-50 text-orange-700 border border-orange-100 rounded-full">
+    {getDaysRemaining(event.startDate)}
+  </span>
+</div>
             </div>
 
             {/* Capacity status */}

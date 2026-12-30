@@ -55,14 +55,13 @@ The frontend is being developed first, followed by backend implementation and in
 
 ## 📁 Project Structure
 
-```bash
+```
 EventSphere-Project/
 │
 ├── public/
+│   └── favicon.svg
 │
 ├── src/
-│   ├── assets/
-│   │
 │   ├── components/
 │   │   ├── common/
 │   │   │   ├── Footer.jsx

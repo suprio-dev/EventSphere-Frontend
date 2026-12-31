@@ -4,7 +4,7 @@
 
 ## 🚀 Live Demo
 
-**Explore EventSphere:** [https://event-sphere-frontend-gamma.vercel.app/](https://event-sphere-frontend-gamma.vercel.app/)
+**Explore EventSphere:** [EventSphere Live](https://event-sphere-frontend-gamma.vercel.app/)
 
 ## 🚧 Project Status
 
@@ -46,6 +46,7 @@ The frontend is being developed first, followed by backend implementation and in
 - [x] Featured events carousel
 - [x] Reusable UI components
 - [x] Client-side routing
+- [x] Event details page
 - [ ] User authentication and authorization
 - [ ] Create, host, and publish events
 - [ ] Event registration and booking management
@@ -55,7 +56,7 @@ The frontend is being developed first, followed by backend implementation and in
 
 ## 📁 Project Structure
 
-```
+```text
 EventSphere-Project/
 │
 ├── public/
@@ -81,6 +82,7 @@ EventSphere-Project/
 │   │
 │   ├── pages/
 │   │   ├── HomePage.jsx
+│   │   ├── EventDetailsPage.jsx
 │   │   └── NotFoundPage.jsx
 │   │
 │   ├── App.jsx
@@ -103,7 +105,7 @@ EventSphere-Project/
 
 ## 📦 Repository Architecture
 
-EventSphere follows a separate repository architecture to maintain modularity and simplify frontend and backend development.
+EventSphere follows a separate repository architecture to maintain modularity, scalability, and independent frontend and backend development.
 
 | Repository | Technologies | Responsibility | Status |
 |---|---|---|---|
@@ -155,8 +157,14 @@ npm run build
 The upcoming development phases will focus on:
 
 - Building a scalable backend architecture.
-- Implementing secure user authentication.
+- Implementing secure user authentication and authorization.
 - Developing event creation and management APIs.
 - Integrating event registration and booking functionality.
 - Implementing payment gateway integration.
 - Connecting the frontend with backend services.
+- Improving application performance, scalability, and user experience.
+
+---
+
+**EventSphere — Discover. Connect. Experience.** 🌐
+

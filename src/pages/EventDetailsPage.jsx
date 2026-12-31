@@ -40,7 +40,6 @@ export default function EventDetailsPage() {
           `https://eventsphere-server-mfdb.onrender.com/api/events/${slug}`,
         );
         setEvent(data);
-        console.log(data);
       } catch (error) {}
 
       setIsLoading(false);
@@ -127,7 +126,7 @@ export default function EventDetailsPage() {
               <span className="inline-flex items-center gap-1.5 whitespace-nowrap bg-[#FFF3E0] text-[#B73E00] border border-[#FFE0B2] text-xs px-2.5 py-1 rounded-full font-medium">
                 <span>
                   <Sparkles className="w-4 h-4" />
-                </span>{" "}
+                </span>
                 Featured Pick
               </span>
             )}
@@ -141,21 +140,21 @@ export default function EventDetailsPage() {
             <span className="flex items-center gap-1 text-orange-300 font-semibold">
               <span>
                 <Calendar className="w-4 h-4" />
-              </span>{" "}
+              </span>
               {formatEventDate(event.startDate)}
             </span>
             <span>•</span>
             <span className="flex items-center gap-1">
               <span>
                 <Clock className="w-4 h-4" />
-              </span>{" "}
+              </span>
               {formatEventTimeRange(event?.startDate, event?.endDate)}
             </span>
             <span>•</span>
             <span className="flex items-center gap-1">
               <span>
                 <MapPin className="w-4 h-4" />
-              </span>{" "}
+              </span>
               {event?.venue}, {event?.city}
             </span>
           </div>
@@ -386,13 +385,13 @@ export default function EventDetailsPage() {
                   Admission Pass
                 </span>
                 <div className="text-3xl font-extrabold text-stone-900 mt-0.5">
-                  {formatPrice(event.price, event.currency)}
+                  {formatPrice(event?.price, event?.currency)}
                 </div>
               </div>
 
               <div className="text-right">
   <span className="text-xs font-semibold px-3 py-1.5 bg-orange-50 text-orange-700 border border-orange-100 rounded-full">
-    {getDaysRemaining(event.startDate)}
+    {getDaysRemaining(event?.startDate)}
   </span>
 </div>
             </div>
@@ -403,7 +402,7 @@ export default function EventDetailsPage() {
                 <span className="flex items-center gap-1.5 font-medium">
                   <span>
                     <Users className="w-4 h-4" />
-                  </span>{" "}
+                  </span>
                   Capacity
                 </span>
                 <span className="font-bold text-stone-900">
@@ -438,7 +437,7 @@ export default function EventDetailsPage() {
               >
                 <span>
                   <Calendar className="w-4 h-4" />
-                </span>{" "}
+                </span>
                 Add to My Schedule
               </button>
             </div>

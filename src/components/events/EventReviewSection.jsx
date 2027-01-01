@@ -1,7 +1,11 @@
 import { formatDistanceToNow, parseISO } from "date-fns";
 import { MessageSquare, Star } from "lucide-react";
 
-export default function EventReviewSection({ reviews,averageRating,numReviews }) {
+export default function EventReviewSection({
+  reviews,
+  averageRating,
+  numReviews,
+}) {
   const isAuthenticated = false;
 
   return (
@@ -17,14 +21,16 @@ export default function EventReviewSection({ reviews,averageRating,numReviews })
         </div>
 
         <div className="flex items-center gap-3">
-         <div className="flex items-center gap-1 text-[#E65100]">
+          <div className="flex items-center gap-1 text-[#E65100]">
             <Star className="w-5 h-5 fill-[#E65100]" />
             <span className="text-lg font-black text-stone-900">
               {averageRating > 0 ? averageRating : "New"}
             </span>
           </div>
           <span className="text-xs text-stone-400 font-medium">
-            ({numReviews} reviews)
+            {numReviews === 1
+              ? `${numReviews} review`
+              : `${numReviews} reviews`}
           </span>
         </div>
       </div>
@@ -85,7 +91,7 @@ export default function EventReviewSection({ reviews,averageRating,numReviews })
 
       {/* Reviews List */}
       <div className="space-y-4">
-        {reviews.length===0? (
+        {reviews.length === 0 ? (
           <div className="text-center py-8 text-stone-500 space-y-2">
             <MessageSquare className="w-8 h-8 text-stone-300 mx-auto" />
             <p className="text-sm font-medium">No reviews written yet</p>
@@ -93,50 +99,52 @@ export default function EventReviewSection({ reviews,averageRating,numReviews })
               Be the first to share your thoughts!
             </p>
           </div>
-        ):  reviews.map((rev) => (
-          <div
-            key={rev.id || rev._id}
-            className="p-4 rounded-2xl bg-white border border-[#F0ECE2] space-y-2.5"
-          >
-            <div className="flex items-center justify-between">
-              <div className="flex items-center gap-2.5">
-                <img
-                  src={rev?.user?.avatar}
-                  alt={rev?.user?.name}
-                  className="w-7 h-7 rounded-full object-cover border border-[#DDD9CE]"
-                />
+        ) : (
+          reviews.map((rev) => (
+            <div
+              key={rev.id || rev._id}
+              className="p-4 rounded-2xl bg-white border border-[#F0ECE2] space-y-2.5"
+            >
+              <div className="flex items-center justify-between">
+                <div className="flex items-center gap-2.5">
+                  <img
+                    src={rev?.user?.avatar}
+                    alt={rev?.user?.name}
+                    className="w-7 h-7 rounded-full object-cover border border-[#DDD9CE]"
+                  />
 
-                <div>
-                  <p className="text-xs font-bold text-stone-900 leading-none">
-                    {rev?.user?.name}
-                  </p>
-                  <p className="text-[10px] text-stone-400 mt-0.5">
-                    {formatDistanceToNow(parseISO(rev.createdAt), {
-                      addSuffix: true,
-                    })}
-                  </p>
+                  <div>
+                    <p className="text-xs font-bold text-stone-900 leading-none">
+                      {rev?.user?.name}
+                    </p>
+                    <p className="text-[10px] text-stone-400 mt-0.5">
+                      {formatDistanceToNow(parseISO(rev.createdAt), {
+                        addSuffix: true,
+                      })}
+                    </p>
+                  </div>
+                </div>
+
+                <div className="flex items-center gap-0.5 text-xs">
+                  {[...Array(5)].map((_, i) => (
+                    <Star
+                      key={i}
+                      className={`w-4 h-4 ${
+                        rev.rating > i
+                          ? "text-amber-500 fill-amber-400"
+                          : "text-stone-200"
+                      }`}
+                    />
+                  ))}
                 </div>
               </div>
 
-              <div className="flex items-center gap-0.5 text-xs">
-                {[...Array(5)].map((_, i) => (
-                  <Star
-                    key={i}
-                    className={`w-4 h-4 ${
-                      rev.rating > i
-                        ? "text-amber-500 fill-amber-400"
-                        : "text-stone-200"
-                    }`}
-                  />
-                ))}
-              </div>
+              <p className="text-xs text-stone-700 leading-relaxed pl-9">
+                {rev.comment}
+              </p>
             </div>
-
-            <p className="text-xs text-stone-700 leading-relaxed pl-9">
-              {rev.comment}
-            </p>
-          </div>
-        ))}
+          ))
+        )}
       </div>
     </section>
   );

@@ -1,6 +1,8 @@
 # EventSphere 🌐
 
-**EventSphere** is a full-stack event management platform designed to make discovering, hosting, and managing events seamless. Users can explore upcoming events, register for their favourite events, manage bookings, and host their own events.
+**Discover. Connect. Experience.**
+
+EventSphere is a full-stack event management platform designed to simplify how people discover, host, and manage events. Users can explore upcoming events, register for their favourite experiences, manage bookings, and host their own events.
 
 ## 🚀 Live Demo
 
@@ -10,7 +12,7 @@
 
 **Currently under active development.**
 
-The frontend is being developed first, followed by backend implementation and integration.
+The frontend is being developed first, with backend development and API integration planned for upcoming phases.
 
 ## 🛠️ Tech Stack
 
@@ -35,11 +37,13 @@ The frontend is being developed first, followed by backend implementation and in
 |---|---|
 | Node.js | JavaScript runtime |
 | Express.js | Backend framework |
-| MongoDB | NoSQL database |
+| MongoDB | Database management |
 | JWT | Authentication and authorization |
 | REST API | Client-server communication |
 
 ## ✨ Features & Roadmap
+
+### Implemented
 
 - [x] Responsive frontend interface
 - [x] Event discovery and exploration UI
@@ -47,11 +51,15 @@ The frontend is being developed first, followed by backend implementation and in
 - [x] Reusable UI components
 - [x] Client-side routing
 - [x] Event details page
+- [x] Favorites state management with Redux Toolkit
+
+### Upcoming
+
 - [ ] User authentication and authorization
-- [ ] Create, host, and publish events
+- [ ] Event creation, hosting, and publishing
 - [ ] Event registration and booking management
 - [ ] User dashboard and booking history
-- [ ] Backend API integration
+- [ ] Backend API development and integration
 - [ ] Payment gateway integration
 
 ## 📁 Project Structure
@@ -63,7 +71,6 @@ EventSphere-Project/
 │   └── favicon.svg
 │
 ├── src/
-│   │
 │   ├── components/
 │   │   ├── common/
 │   │   │   ├── Footer.jsx
@@ -111,14 +118,14 @@ EventSphere-Project/
 └── vite.config.js
 ```
 
-## 📦 Repository Architecture
+## 🏗️ Repository Architecture
 
 EventSphere follows a separate repository architecture to maintain modularity, scalability, and independent frontend and backend development.
 
 | Repository | Technologies | Responsibility | Status |
 |---|---|---|---|
-| **EventSphere-Frontend** | React, Vite, Tailwind CSS | User interface, event discovery and client-side functionality | Under Development |
-| **EventSphere-Backend** | Node.js, Express.js, MongoDB | REST APIs, authentication, event management and booking operations | Coming Soon |
+| **EventSphere-Frontend** | React, Vite, Tailwind CSS | User interface and client-side functionality | Under Development |
+| **EventSphere-Backend** | Node.js, Express.js, MongoDB | REST APIs, authentication, event management, and bookings | Planned |
 
 ## ⚙️ Getting Started
 
@@ -152,7 +159,7 @@ npm install
 npm run dev
 ```
 
-The application will be available at the local development URL provided by Vite.
+Open the local development URL provided by Vite to explore the application.
 
 ### 5. Build for production
 
@@ -160,19 +167,22 @@ The application will be available at the local development URL provided by Vite.
 npm run build
 ```
 
-## 🔮 Future Development
+## 🔮 What's Next?
 
 The upcoming development phases will focus on:
 
 - Building a scalable backend architecture.
-- Implementing secure user authentication and authorization.
+- Implementing secure authentication and authorization.
 - Developing event creation and management APIs.
-- Integrating event registration and booking functionality.
-- Implementing payment gateway integration.
-- Connecting the frontend with backend services.
-- Improving application performance, scalability, and user experience.
+- Integrating event registration and booking workflows.
+- Implementing secure payment processing.
+- Connecting frontend services with backend APIs.
+- Improving application performance and scalability.
+
+## 📄 License
+
+This project is licensed under the [Apache License 2.0](./LICENSE).
 
 ---
 
 **EventSphere — Discover. Connect. Experience.** 🌐
-

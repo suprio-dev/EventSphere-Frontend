@@ -63,6 +63,7 @@ EventSphere-Project/
 │   └── favicon.svg
 │
 ├── src/
+│   │
 │   ├── components/
 │   │   ├── common/
 │   │   │   ├── Footer.jsx
@@ -85,6 +86,12 @@ EventSphere-Project/
 │   │   ├── HomePage.jsx
 │   │   ├── EventDetailsPage.jsx
 │   │   └── NotFoundPage.jsx
+│   │
+│   ├── store/
+│   │   ├── slices/
+│   │   │   └── favoriteSlice.js
+│   │   │
+│   │   └── index.js
 │   │
 │   ├── App.jsx
 │   ├── index.css

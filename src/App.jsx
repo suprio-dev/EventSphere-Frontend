@@ -1,12 +1,12 @@
 import { Routes, Route, useLocation } from "react-router";
 import Navbar from "./components/common/Navbar";
 import Footer from "./components/common/Footer";
-
 import HomePage from "./pages/HomePage";
-import NotFoundPage from "./pages/NotFoundPage";
-import { useEffect } from "react";
-import EventDetailsPage from "./pages/EventDetailsPage";
+import { lazy, Suspense, useEffect } from "react";
 import { Toaster } from "sonner";
+
+const EventDetailsPage = lazy(() => import("./pages/EventDetailsPage"));
+const NotFoundPage = lazy(() => import("./pages/NotFoundPage"));
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -22,11 +22,19 @@ export function App() {
       <ScrollToTop />
       <Navbar />
       <div className="flex-1">
-        <Routes>
-          <Route path="/" element={<HomePage />} />
-          <Route path="/events/:slug" element={<EventDetailsPage />} />
-          <Route path="*" element={<NotFoundPage />} />
-        </Routes>
+        <Suspense
+          fallback={
+            <div className="min-h-screen flex items-center justify-center">
+              Loading...
+            </div>
+          }
+        >
+          <Routes>
+            <Route path="/" element={<HomePage />} />
+            <Route path="/events/:slug" element={<EventDetailsPage />} />
+            <Route path="*" element={<NotFoundPage />} />
+          </Routes>
+        </Suspense>
       </div>
       <Footer />
       <Toaster

@@ -6,7 +6,6 @@ export default function EventCard({ event }) {
   const {
     city,
     currency,
-    id,
     format,
     price,
     startDate,
